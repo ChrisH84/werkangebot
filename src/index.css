@@ -1,0 +1,4 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+:root{font-family:Inter,ui-sans-serif,system-ui,sans-serif;color-scheme:light;background:#f3f6fa} *{box-sizing:border-box} body{margin:0;min-width:320px;min-height:100vh} button{cursor:pointer}
+@layer utilities{.glass{@apply border border-white/60 bg-white/70 backdrop-blur-xl dark:border-white/10 dark:bg-slate-900/70}.glass-strong{@apply border border-white/70 bg-white/85 backdrop-blur-2xl dark:border-white/10 dark:bg-slate-900/80}.card-premium{@apply rounded-2xl border border-white/70 bg-white/80 backdrop-blur-xl transition-all duration-300 hover:-translate-y-0.5 dark:border-white/10 dark:bg-slate-900/75;box-shadow:0 10px 35px rgba(15,23,42,.08)}.btn-primary-premium{@apply rounded-xl bg-gradient-to-br from-orange-400 to-orange-600 text-white transition-all duration-300 hover:-translate-y-0.5;box-shadow:0 10px 24px rgba(255,122,0,.28)}}

@@ -1,0 +1,1 @@
+export const euro=new Intl.NumberFormat("de-AT",{style:"currency",currency:"EUR"});

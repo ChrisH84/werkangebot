@@ -1,0 +1,1 @@
+import * as React from"react";import{cn}from"@/lib/utils";export function Input({className,type,...p}:React.ComponentProps<"input">){return <input type={type} className={cn("h-9 w-full rounded-md border bg-white/70 px-3 text-sm outline-none focus:ring-2 focus:ring-orange-500",className)}{...p}/>}

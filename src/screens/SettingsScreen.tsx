@@ -1,0 +1,1 @@
+import{Card,CardContent}from"@/components/ui/card";import{Switch}from"@/components/ui/switch";export function SettingsScreen(){return <div><h1 className="mb-6 text-3xl font-bold">Einstellungen</h1><Card className="card-premium max-w-2xl"><CardContent className="flex justify-between p-5"><span>KI-Vorschläge aktivieren</span><Switch defaultChecked/></CardContent></Card></div>}

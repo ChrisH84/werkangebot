@@ -1,0 +1,1 @@
+import{Badge}from"@/components/ui/badge";import{STATUS}from"@/constants/status";import type{OfferStatus}from"@/types";export function StatusBadge({status}:{status:OfferStatus}){const s=STATUS[status];return <Badge className={s.badge}><span className={`mr-1 size-2 rounded-full ${s.dot}`}/>{status}</Badge>}
