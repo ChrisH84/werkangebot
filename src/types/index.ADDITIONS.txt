@@ -1,0 +1,5 @@
+Füge diese Exporte in deine bestehende src/types/index.ts ein, falls sie noch nicht vorhanden sind:
+
+export * from "./Offer";
+export * from "./OfferPosition";
+export * from "./offerStore";

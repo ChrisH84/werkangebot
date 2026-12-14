@@ -1,39 +1,36 @@
-import { OfferPosition } from "./OfferPosition";
+import type { OfferPosition } from "./OfferPosition";
 
 export type OfferStatus =
-    | "Entwurf"
-    | "Versendet"
-    | "Angenommen"
-    | "Abgelehnt";
+  | "Entwurf"
+  | "Versendet"
+  | "Angenommen"
+  | "Abgelehnt";
 
 export interface Offer {
-    id?: string | number;
-
-    no: string;
-
-    title: string;
-
-    customer: string;
-
-    amount: number;
-
-    status: OfferStatus;
-
-    offerNumber?: string;
-
-    customerId?: string;
-
-    customerName?: string;
-
-    positions?: OfferPosition[];
-
-    subtotal?: number;
-
-    taxAmount?: number;
-
-    totalAmount?: number;
-
-    createdAt?: string;
-
-    updatedAt?: string;
+  id: string;
+  tenantId: string;
+  offerNumber: string;
+  title: string;
+  customerId: string;
+  customerName: string;
+  status: OfferStatus;
+  positions: OfferPosition[];
+  taxRate: number;
+  notes: string;
+  validUntil?: string;
+  createdAt: string;
+  updatedAt: string;
 }
+
+export type OfferFormValues = Pick<
+  Offer,
+  | "offerNumber"
+  | "title"
+  | "customerId"
+  | "customerName"
+  | "status"
+  | "positions"
+  | "taxRate"
+  | "notes"
+  | "validUntil"
+>;

@@ -1,5 +1,4 @@
 import type { Customer, CustomerFormValues } from "./Customer";
-import type { Offer } from "./Offer";
 
 export interface CustomerStore {
   customers: Customer[];
@@ -8,11 +7,5 @@ export interface CustomerStore {
   removeCustomer: (id: string) => void;
   getCustomerById: (id: string) => Customer | undefined;
   clearCustomers: () => void;
-}
-
-export interface OfferStore {
-  offers: Offer[];
-  addOffer: (offer: Offer) => void;
-  updateOffer: (offer: Offer) => void;
-  removeOffer: (id: string) => void;
+  getCustomersByTenant: (tenantId: string) => Customer[];
 }

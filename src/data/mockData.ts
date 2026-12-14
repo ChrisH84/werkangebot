@@ -1,6 +1,5 @@
 import type {
     Customer,
-    Offer,
     OfferPosition,
 } from "@/types";
 
@@ -10,7 +9,7 @@ import type {
 
 export const initialPositions: OfferPosition[] = [
     {
-        id: 1,
+        id: "position-1",
         title: "Terrassenbelag Lärche",
         description: "Lärchendielen, gehobelt, 28 mm",
         quantity: 30,
@@ -19,7 +18,7 @@ export const initialPositions: OfferPosition[] = [
     },
 
     {
-        id: 2,
+        id: "position-2",
         title: "Aluminium-Unterkonstruktion",
         description:
             "Inklusive Abstandhalter und Befestigung",
@@ -29,7 +28,7 @@ export const initialPositions: OfferPosition[] = [
     },
 
     {
-        id: 3,
+        id: "position-3",
         title: "Montage",
         description:
             "Fachgerechte Montage und Ausrichtung",
@@ -43,56 +42,6 @@ export const initialPositions: OfferPosition[] = [
    OFFERS
    ================================================== */
 
-export const offers: Offer[] = [
-    {
-        no: "A-2026-00124",
-        title: "Terrasse Müller",
-        customer: "Familie Müller",
-        amount: 5070,
-        status: "Entwurf",
-    },
-
-    {
-        no: "A-2026-00123",
-        title: "Carport Huber",
-        customer: "Martin Huber",
-        amount: 12400,
-        status: "Versendet",
-    },
-
-    {
-        no: "A-2026-00122",
-        title: "Sichtschutz Berger",
-        customer: "Anna Berger",
-        amount: 3850,
-        status: "Angenommen",
-    },
-
-    {
-        no: "A-2026-00121",
-        title: "Gartenhaus Schuster",
-        customer: "Leonard Schuster",
-        amount: 9150,
-        status: "Angenommen",
-    },
-
-    {
-        no: "A-2026-00120",
-        title: "Lamellenzaun Wagner",
-        customer: "Christian Wagner",
-        amount: 4650,
-        status: "Versendet",
-    },
-
-    {
-        no: "A-2026-00119",
-        title: "Terrassenüberdachung Huber",
-        customer: "Huber GmbH",
-        amount: 18700,
-        status: "Entwurf",
-    },
-];
-
 /* ==================================================
    CUSTOMERS
    ================================================== */
@@ -100,6 +49,7 @@ export const offers: Offer[] = [
 export const customers: Customer[] = [
     {
         id: "cust-1",
+        tenantId: "tenant-default",
         companyName: "Familie Müller",
         contactName: "Familie Müller",
         email: "mueller@beispiel.at",
@@ -111,6 +61,7 @@ export const customers: Customer[] = [
 
     {
         id: "cust-2",
+        tenantId: "tenant-default",
         companyName: "Martin Huber",
         contactName: "Martin Huber",
         email: "m.huber@beispiel.at",
@@ -122,6 +73,7 @@ export const customers: Customer[] = [
 
     {
         id: "cust-3",
+        tenantId: "tenant-default",
         companyName: "Anna Berger",
         contactName: "Anna Berger",
         email: "anna.berger@beispiel.at",
@@ -133,6 +85,7 @@ export const customers: Customer[] = [
 
     {
         id: "cust-4",
+        tenantId: "tenant-default",
         companyName: "Leonard Schuster",
         contactName: "Leonard Schuster",
         email: "leonard.schuster@beispiel.at",
@@ -144,6 +97,7 @@ export const customers: Customer[] = [
 
     {
         id: "cust-5",
+        tenantId: "tenant-default",
         companyName: "Huber GmbH",
         contactName: "Buchhaltung Huber",
         email: "office@huber-gmbh.at",
@@ -155,6 +109,7 @@ export const customers: Customer[] = [
 
     {
         id: "cust-6",
+        tenantId: "tenant-default",
         companyName: "Christian Wagner",
         contactName: "Christian Wagner",
         email: "wagner@beispiel.at",
@@ -216,7 +171,7 @@ export const sampleTranscript =
 
 export const generatedPositions: OfferPosition[] = [
     {
-        id: 100,
+        id: "generated-100",
         title: "Terrassenbelag Lärche",
         description:
             "Durch KI aus Spracheingabe erkannt",
@@ -226,7 +181,7 @@ export const generatedPositions: OfferPosition[] = [
     },
 
     {
-        id: 101,
+        id: "generated-101",
         title: "Aluminium-Unterkonstruktion",
         description:
             "Durch KI aus Spracheingabe erkannt",
